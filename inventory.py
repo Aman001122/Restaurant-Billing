@@ -1,5 +1,5 @@
 from data import menu
 
 def update_inventory(order):
-    for item_id, qty in order.items():
-        menu[item_id]["stock"] -= qty
+    for i, qty in order.items():
+        menu[i]["stock"] -= qty
